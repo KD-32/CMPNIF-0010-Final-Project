@@ -1,3 +1,17 @@
-# CMPINF-0010-Final-Project
+# Best Neighborhood in Pittsburgh
 
-# Seth Markowitz, Lucas Botelho, Kyle Dailey
+CMPINF 0010 Final Project
+
+**Group members:** Seth Markowitz, Lucas Botelho, Kyle Dailey
+
+## Project
+
+We compared Pittsburgh neighborhoods using three factors: safety, recreation, and environment. We used police incident records from 2022, playground locations, and the City of Pittsburgh's managed-tree inventory.
+
+We ranked neighborhoods separately for each category. Fewer reported incidents ranked higher for safety, while more playgrounds and trees ranked higher for recreation and environment. We averaged the three ranks to get one overall score, with the lowest score ranking first.
+
+## Data sources
+
+- [Police Incident Blotter (Archived)](https://data.wprdc.org/dataset/uniform-crime-reporting-data)
+- [City of Pittsburgh Playgrounds](https://data.wprdc.org/dataset/?tags=playgrounds)
+- [City of Pittsburgh Trees](https://data.wprdc.org/dataset/?tags=forestry)
