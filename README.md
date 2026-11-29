@@ -12,6 +12,6 @@ We ranked neighborhoods separately for each category. Fewer reported incidents r
 
 ## Data sources
 
-- [Police Incident Blotter (Archived)](https://data.wprdc.org/dataset/uniform-crime-reporting-data)
-- [City of Pittsburgh Playgrounds](https://data.wprdc.org/dataset/?tags=playgrounds)
-- [City of Pittsburgh Trees](https://data.wprdc.org/dataset/?tags=forestry)
+- [Police Incident Blotter](https://data.wprdc.org/dataset/uniform-crime-reporting-data)
+- [City of Pittsburgh Playgrounds](https://data.wprdc.org/dataset/playgrounds)
+- [City of Pittsburgh Trees](http://data.wprdc.org/dataset/city-trees)
