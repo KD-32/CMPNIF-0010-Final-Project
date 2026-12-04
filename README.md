@@ -3,7 +3,8 @@
 CMPINF 0010 Final Project
 
 **Team Name:** Team Highland
-- **Canvas Group Number:** 27
+
+**Canvas Group Number:** 27
 
 ## Team Members
 
