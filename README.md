@@ -1,35 +1,39 @@
-# Try Jupyter, powered by JupyterLite
+# Finding the Best Neighborhood in Pittsburgh
 
-[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter.org/try-jupyter)
+CMPINF 0010 Final Project
 
-A tour of Jupyter and IPython, powered by JupyterLite.
+**Team Name:** Team Highland
+**Canvas Group Number:** 27
 
-## ✨ Try it in your browser ✨
+## Team Members
 
-➡️ **https://jupyter.org/try-jupyter**
+- Seth Markowitz - SEM539@pitt.edu
+- Kyle Dailey - KWD20@pitt.edu
+- Lucas Botelho - LBB66@pitt.edu
 
-Clicking the link above should load a JupyterLab environment running in your browser. Open the Introductory notebook at `notebooks/Intro.ipynb` to get started.
+## Overview
 
-## About this repository
+This repo contains our analysis of Pittsburgh neighborhoods to determine which neighborhood performs the best based on the 3 factors we chose, which are safety, recreation, and the environment. More info on those 3 categories below.
 
-This is a demonstration repository meant for use at `try.jupyter.org`. It uses the [JupyterLite project](https://jupyterlite.readthedocs.io/en/latest/) to embed a self-contained Jupyter environment in the browser, along with many popular packages in scientific computing.
+## Datasets
 
-It uses GitHub pages to serve the JupyterLite bundle, and is accessible at https://jupyter.org/try-jupyter.
+All three datasets were obtained from the Western Pennsylvania Regional Data Center (WPRDC).
 
-### How to edit these notebooks
+- [Police Incident Blotter](https://data.wprdc.org/dataset/uniform-crime-reporting-data) - We used reported police incidents from 2022 to compare safety across Pittsburgh neighborhoods.
+- [City of Pittsburgh Playgrounds](https://data.wprdc.org/dataset/playgrounds) - We compared the number of playgrounds in each neighborhood to measure recreation.
+- [City of Pittsburgh Trees](https://data.wprdc.org/dataset/city-trees) - We compared the number of city-managed trees in each neighborhood to measure the environment.
 
-The notebooks in this repository are written with [JupyterLite kernels](https://jupyterlite.readthedocs.io/en/latest/kernels/index.html), so if you edit them locally, you will likely over-write the kernel information with your local kernels.
-As such, the easiest way to make edits to them is to do so [**via the Try Jupyter Page**](https://jupyter.org/try-jupyter).
-Make the edits you wish at that URL, then download the notebook and replace the one in a repository locally.
+## Notebooks
 
-### Beta site
+- **Seth Markowitz:** Safety_Analysis.ipynb - Safety
+- **Kyle Dailey:** Recreation_Analysis.ipynb - Recreation
+- **Lucas Botelho:** Environment_Analysis.ipynb - Environment
+- **Combined Notebook:** Final_Combined.ipynb - Our combined analysis, overall rankings, and conclusions.
 
-The beta site at https://jupyter.org/try-jupyter/beta/ serves the same notebooks with the pre-releases of JupyterLite, JupyterLab and Jupyter Notebook.
-`pixi run build-beta` builds it into `dist/beta` after `pixi run build`, and it loads the xeus kernel packages of the stable site to stay within the 1 GB limit of GitHub Pages.
-To follow a newer pre-release of a package, set its label channel (`_alpha`, `_beta` or `_rc`) and its lower bound in `pyproject.toml`, then run `pixi update -e beta`.
-Remove the label channel of a package once its final release is on conda-forge.
+## Our Approach
 
-### Report a Problem dialog
+We decided to give each of our three metrics equal weight because we felt that safety, recreation, and the environment were all important factors when determining the best neighborhood. We ranked each neighborhood based on the three individual metrics and then averaged their rankings to determine an overall winner.
 
-The `feedback` folder holds a prebuilt JupyterLab extension, written by hand in `feedback/static/remoteEntry.js` so that it needs no build.
-It adds **Help > Report a Problem…**, which asks what the problem is about and opens a pre-filled issue in the repository that matches the answer.
+## Results and Conclusion
+
+Based on our combined analysis, **Highland Park** ranked first overall. However, just because Highland Park ranked first based on the data we used doesn't mean that it's objectively the best neighborhood in Pittsburgh. Just off of these metrics, it does, but it simply performed the best overall across the metrics we chose and doesn't reflect every important factor. Everyone has different priorities when it comes to where they live, and using different datasets or metrics could lead to a completely different result.
